@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "absent_optional_tool_calls": 2000,
+    "arrays": 15,
+    "explicit_null_keys": 2805,
+    "explicit_null_tool_calls": 2000,
+    "heterogeneous_arg_sets": 150,
+    "nested_objects": 24,
+    "optional_nullable_fields": 60
+  },
+  "compressed_fixture_bytes": 93682,
+  "compressed_fixture_limit_bytes": 5242880,
+  "fixture_sha256": "3c5cb10c5b388146d99c90803779ad8086848de7c2222166cca4ac477ebd74e1",
+  "rows": 1200,
+  "schema_usage": {
+    "create_ticket": 200,
+    "deploy_service": 200,
+    "manage_inventory": 100,
+    "open_issue": 200,
+    "provision_cluster": 200,
+    "query_metrics": 100,
+    "refund_payment": 200,
+    "schedule_meeting": 200,
+    "search_orders": 100,
+    "send_email": 200,
+    "translate_text": 200,
+    "update_record": 100
+  },
+  "schemas": 12,
+  "schemas_sha256": "b3ff6327ba5ac6baba883ccb3f80971441e0503b74c66db229b5ccde24e65aca",
+  "seed": 20261227,
+  "tool_calls": 2000,
+  "uncompressed_bytes": 1271840,
+  "uncompressed_lines": 1200,
+  "uncompressed_sha256": "e7964ffbaa4059d986c348f7656d0713687660259dbcfeef4095a21e1a67ce1a"
+}

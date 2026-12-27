@@ -1,0 +1,110 @@
+{
+  "arrow_mechanism": {
+    "description": "ordinary HF Datasets from_list Arrow struct inference + Parquet reload",
+    "inserted_nulls": 131590,
+    "records_with_inserted_nulls": 1200,
+    "samples": [
+      {
+        "call_id": "call-0000-0",
+        "inserted_paths": 65,
+        "pointer": "/watchers/0/name",
+        "record_id": "conv-0000",
+        "tool": "create_ticket"
+      },
+      {
+        "call_id": "call-0001-0",
+        "inserted_paths": 65,
+        "pointer": "/requester",
+        "record_id": "conv-0001",
+        "tool": "deploy_service"
+      },
+      {
+        "call_id": "call-0001-1",
+        "inserted_paths": 64,
+        "pointer": "/ticket_context/parent_id",
+        "record_id": "conv-0001",
+        "tool": "create_ticket"
+      },
+      {
+        "call_id": "call-0002-0",
+        "inserted_paths": 66,
+        "pointer": "/inventory_adjustment/reason_code",
+        "record_id": "conv-0002",
+        "tool": "manage_inventory"
+      },
+      {
+        "call_id": "call-0002-1",
+        "inserted_paths": 66,
+        "pointer": "/requester",
+        "record_id": "conv-0002",
+        "tool": "schedule_meeting"
+      }
+    ],
+    "tool_calls": 2000
+  },
+  "explicit_null_keys_in_source": 2805,
+  "inserted_nulls": 131590,
+  "nulls_remaining_after_trl": 0,
+  "pinned_versions": {
+    "datasets": "4.8.3",
+    "pyarrow": "27.0.0",
+    "python": "3.12",
+    "trl": "1.20.0"
+  },
+  "records": 1200,
+  "records_with_inserted_nulls": 1200,
+  "records_with_removed_explicit_nulls": 1200,
+  "removed_explicit_nulls": 2805,
+  "tool_calls": 2000,
+  "trl": {
+    "function_line_count": 33,
+    "remove_none_values_sha256": "bf7d5d5aab1aa6192d2e6f7801ff8dff9d311c615ef7a9de2afa255a11319a4b",
+    "trl_utils_path": ".runtime/trl/trl/trainer/utils.py",
+    "trl_utils_sha256": "2f0ba23387fe96cb60b165479bab49e32976c761be0dbbec08ee7d045444d77f",
+    "trl_version": "1.20.0"
+  },
+  "trl_cleanup_mechanism": {
+    "description": "TRL remove_none_values applied to Arrow-loaded arguments",
+    "nulls_remaining_after_trl": 0,
+    "records_with_removed_explicit_nulls": 1200,
+    "removed_explicit_nulls": 2805,
+    "samples": [
+      {
+        "call_id": "call-0000-0",
+        "pointer": "/due_date",
+        "record_id": "conv-0000",
+        "removed_paths": 3,
+        "tool": "create_ticket"
+      },
+      {
+        "call_id": "call-0001-0",
+        "pointer": "/replicas",
+        "record_id": "conv-0001",
+        "removed_paths": 1,
+        "tool": "deploy_service"
+      },
+      {
+        "call_id": "call-0001-1",
+        "pointer": "/due_date",
+        "record_id": "conv-0001",
+        "removed_paths": 1,
+        "tool": "create_ticket"
+      },
+      {
+        "call_id": "call-0002-0",
+        "pointer": "/reorder_point",
+        "record_id": "conv-0002",
+        "removed_paths": 1,
+        "tool": "manage_inventory"
+      },
+      {
+        "call_id": "call-0002-1",
+        "pointer": "/duration_minutes",
+        "record_id": "conv-0002",
+        "removed_paths": 1,
+        "tool": "schedule_meeting"
+      }
+    ],
+    "tool_calls": 2000
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "altered_paths_detected": 16796,
+  "altered_paths_total": 16796,
+  "altered_records": 300,
+  "arrow_altered": {
+    "changed_records": 150,
+    "detected_paths": 16434,
+    "expected_paths": 16434,
+    "extra_paths": 0,
+    "kind_counts": {
+      "absent_to_null": 16434
+    },
+    "matched_paths": 16434,
+    "missing_paths": 0,
+    "missing_samples": [],
+    "records": 150,
+    "samples": [
+      {
+        "changes": [
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/watchers/0/name",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/service",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/version",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/deploy_steps",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/replicas",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/ticket_context",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/ticket_labels",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/sku",
+            "source_present": false,
+            "source_type": null
+          }
+        ],
+        "detected_paths": 65,
+        "expected_paths": 65,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0000"
+      },
+      {
+        "changes": [
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/requester",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/title",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/due_date",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/watchers",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/assignee",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/ticket_context",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/ticket_labels",
+            "source_present": false,
+            "source_type": null
+          },
+          {
+            "archive_present": true,
+            "archive_type": "null",
+            "kind": "absent_to_null",
+            "path": "/messages/1/tool_calls/0/function/arguments/sku",
+            "source_present": false,
+            "source_type": null
+          }
+        ],
+        "detected_paths": 129,
+        "expected_paths": 129,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0001"
+      }
+    ]
+  },
+  "false_positive_records": 0,
+  "false_positives": 0,
+  "kind_counts": {
+    "absent_to_null": 16434,
+    "null_to_absent": 362
+  },
+  "path_recall": 1.0,
+  "pinned_versions": {
+    "datasets": "4.8.3",
+    "pyarrow": "27.0.0",
+    "python": "3.12"
+  },
+  "trl_cleanup_altered": {
+    "changed_records": 150,
+    "detected_paths": 362,
+    "expected_paths": 362,
+    "extra_paths": 0,
+    "kind_counts": {
+      "null_to_absent": 362
+    },
+    "matched_paths": 362,
+    "missing_paths": 0,
+    "missing_samples": [],
+    "records": 150,
+    "samples": [
+      {
+        "changes": [
+          {
+            "archive_present": false,
+            "archive_type": null,
+            "kind": "null_to_absent",
+            "path": "/messages/1/tool_calls/0/function/arguments/currency",
+            "source_present": true,
+            "source_type": "null"
+          }
+        ],
+        "detected_paths": 1,
+        "expected_paths": 1,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0150"
+      },
+      {
+        "changes": [
+          {
+            "archive_present": false,
+            "archive_type": null,
+            "kind": "null_to_absent",
+            "path": "/messages/1/tool_calls/0/function/arguments/agenda",
+            "source_present": true,
+            "source_type": "null"
+          },
+          {
+            "archive_present": false,
+            "archive_type": null,
+            "kind": "null_to_absent",
+            "path": "/messages/1/tool_calls/1/function/arguments/currency",
+            "source_present": true,
+            "source_type": "null"
+          }
+        ],
+        "detected_paths": 2,
+        "expected_paths": 2,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0151"
+      }
+    ]
+  },
+  "unchanged_controls": {
+    "changed_records": 0,
+    "detected_paths": 0,
+    "expected_paths": 0,
+    "extra_paths": 0,
+    "kind_counts": {},
+    "matched_paths": 0,
+    "missing_paths": 0,
+    "missing_samples": [],
+    "records": 300,
+    "samples": [
+      {
+        "changes": [],
+        "detected_paths": 0,
+        "expected_paths": 0,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0600"
+      },
+      {
+        "changes": [],
+        "detected_paths": 0,
+        "expected_paths": 0,
+        "extra_paths": 0,
+        "missing_paths": 0,
+        "record_id": "conv-0601"
+      }
+    ]
+  },
+  "unchanged_records": 300
+}

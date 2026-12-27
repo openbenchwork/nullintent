@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: offline unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v10
+        with:
+          version: "0.11.32"
+      - name: Install pinned dependencies
+        run: uv sync --extra dev
+      - name: Lint
+        run: uv run ruff check .
+      - name: Unit tests (pure logic, no live tools)
+        run: uv run pytest -m "not live"
+
+  live:
+    name: live tools + release gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v10
+        with:
+          version: "0.11.32"
+      - name: Install pinned dependencies
+        run: uv sync --extra dev
+      - name: Install pinned TRL 1.20.0 source wheel (no-deps)
+        run: make install-trl
+      - name: Verify checked-in gate.json is fresh
+        run: |
+          cp reports/gate.json /tmp/gate.checked.json
+          uv run python experiments/check_gate.py
+          diff -u /tmp/gate.checked.json reports/gate.json
+      - name: Regenerate all evidence and run gate
+        run: make gate
+      - name: Run all tests (including live Arrow/Datasets/Parquet/TRL)
+        run: uv run pytest
+      - name: Lint
+        run: uv run ruff check .
+      - name: Build package
+        run: uv build

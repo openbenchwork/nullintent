@@ -1,0 +1,23 @@
+{
+  "features": "{'id': Value('string'), 'scenario': Value('string'), 'messages': List({'role': Value('string'), 'content': Value('string'), 'tool_calls': List({'id': Value('string'), 'type': Value('string'), 'function': {'name': Value('string'), 'arguments': Json(decode=True)}}), 'tool_call_id': Value('string'), 'name': Value('string')})}",
+  "fixed_arrow_sidecar": {
+    "calls": 2000,
+    "mismatches": 0,
+    "sidecar_compressed_bytes": 24251,
+    "sidecar_entries": 2000
+  },
+  "migration_path": "JSONL -> Datasets Json() feature -> Parquet -> Dataset.from_parquet",
+  "mismatched_record_ids": [],
+  "parquet_bytes": 779694,
+  "pinned_versions": {
+    "datasets": "4.8.3",
+    "pyarrow": "27.0.0",
+    "python": "3.12"
+  },
+  "presence_mismatches": 0,
+  "records": 1200,
+  "reloaded_records": 1200,
+  "semantic_mismatches": 0,
+  "source_records": 1200,
+  "uses_json_feature": true
+}

@@ -1,0 +1,139 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "1,200 synthetic agent conversations / 12 tool schemas (optional nullable fields, nested objects, arrays, heterogeneous arg sets); compressed fixtures <=5 MiB.",
+      "id": "S1",
+      "observed": {
+        "actual_fixture_bytes": 93682,
+        "actual_fixture_lines": 1200,
+        "categories": {
+          "absent_optional_tool_calls": 2000,
+          "arrays": 15,
+          "explicit_null_keys": 2805,
+          "explicit_null_tool_calls": 2000,
+          "heterogeneous_arg_sets": 150,
+          "nested_objects": 24,
+          "optional_nullable_fields": 60
+        },
+        "compressed_fixture_bytes": 93682,
+        "fixture_file_consistent": true,
+        "rows": 1200,
+        "schemas": 12
+      },
+      "passed": true,
+      "threshold": "rows==1200; schemas==12; compressed_fixture_bytes<=5242880; categories>0 for ['optional_nullable_fields', 'nested_objects', 'arrays', 'heterogeneous_arg_sets', 'explicit_null_tool_calls', 'absent_optional_tool_calls']; fixture file matches report"
+    },
+    {
+      "description": ">=100 absent-to-null changes via ordinary Arrow struct inference and >=100 intentional-null deletions via TRL's actual cleanup utility.",
+      "id": "S2",
+      "observed": {
+        "explicit_null_keys_in_source": 2805,
+        "inserted_nulls": 131590,
+        "nulls_remaining_after_trl": 0,
+        "removed_explicit_nulls": 2805,
+        "trl_source_ok": true,
+        "trl_utils_sha256": "2f0ba23387fe96cb60b165479bab49e32976c761be0dbbec08ee7d045444d77f",
+        "trl_utils_sha256_matches_pinned": true,
+        "trl_version": "1.20.0"
+      },
+      "passed": true,
+      "threshold": "inserted_nulls>=100; removed_explicit_nulls>=100; TRL 1.20.0 source hash verified"
+    },
+    {
+      "description": "Detect every changed argument path across 300 deliberately altered records; 0 false positives across 300 unchanged records.",
+      "id": "S3",
+      "observed": {
+        "altered_paths_detected": 16796,
+        "altered_paths_total": 16796,
+        "altered_records": 300,
+        "false_positives": 0,
+        "kind_counts": {
+          "absent_to_null": 16434,
+          "null_to_absent": 362
+        },
+        "path_recall": 1.0,
+        "unchanged_records": 300
+      },
+      "passed": true,
+      "threshold": "altered_records==300; unchanged_records==300; altered_paths_detected==altered_paths_total (path_recall==1.0); false_positives==0"
+    },
+    {
+      "description": "Preserve all 1,200 records semantically through JSONL -> Datasets Json() -> Parquet -> reload including exact field-presence distinctions; semantic_mismatches==0, presence_mismatches==0.",
+      "id": "S4",
+      "observed": {
+        "features": "{'id': Value('string'), 'scenario': Value('string'), 'messages': List({'role': Value('string'), 'content': Value('string'), 'tool_calls': List({'id': Value('string'), 'type': Value('string'), 'function': {'name': Value('string'), 'arguments': Json(decode=True)}}), 'tool_call_id': Value('string'), 'name': Value('string')})}",
+        "fixed_arrow_sidecar": {
+          "calls": 2000,
+          "mismatches": 0,
+          "sidecar_compressed_bytes": 24251,
+          "sidecar_entries": 2000
+        },
+        "presence_mismatches": 0,
+        "records": 1200,
+        "reloaded_records": 1200,
+        "semantic_mismatches": 0,
+        "uses_json_feature": true
+      },
+      "passed": true,
+      "threshold": "records==1200; semantic_mismatches==0; presence_mismatches==0; Datasets Json() feature present on reloaded Parquet"
+    },
+    {
+      "description": "Correctly abstain on all 100 ambiguous archive-only pairs; abstentions==100, invented_values==0.",
+      "id": "S5",
+      "observed": {
+        "abstentions": 100,
+        "collapsed_pairs": 100,
+        "invented_values": 0,
+        "pairs": 100
+      },
+      "passed": true,
+      "threshold": "pairs==100; collapsed_pairs==100; abstentions==100; invented_values==0"
+    }
+  ],
+  "criteria_source": "proposals/batch-07-selected.md#nullintent (copied to GATE.md)",
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "Either baseline corruption mechanism is absent.",
+      "id": "K1",
+      "observed": {
+        "inserted_nulls": 131590,
+        "removed_explicit_nulls": 2805
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any migrated record changes meaning.",
+      "id": "K2",
+      "observed": {
+        "presence_mismatches": 0,
+        "semantic_mismatches": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Any unchanged control is flagged.",
+      "id": "K3",
+      "observed": {
+        "false_positives": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "Archive-only recovery invents an original field value.",
+      "id": "K4",
+      "observed": {
+        "invented_values": 0
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "pinned_versions": {
+    "datasets": "4.8.3",
+    "pyarrow": "27.0.0",
+    "python": "3.12",
+    "trl": "1.20.0"
+  }
+}

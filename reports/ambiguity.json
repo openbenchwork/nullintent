@@ -1,0 +1,152 @@
+{
+  "abstentions": 100,
+  "arrow_schema_fields": 69,
+  "collapsed_pairs": 100,
+  "invented_values": 0,
+  "pairs": 100,
+  "pinned_versions": {
+    "datasets": "4.8.3",
+    "pyarrow": "27.0.0",
+    "python": "3.12"
+  },
+  "samples": [
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/assignee",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0000-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 0,
+      "path": "/arguments/assignee",
+      "record_id": "conv-0000",
+      "source_distinct": true,
+      "tool": "create_ticket"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/region",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0001-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 1,
+      "path": "/arguments/region",
+      "record_id": "conv-0001",
+      "source_distinct": true,
+      "tool": "deploy_service"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/notes",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0002-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 2,
+      "path": "/arguments/notes",
+      "record_id": "conv-0002",
+      "source_distinct": true,
+      "tool": "manage_inventory"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/assignee",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0003-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 3,
+      "path": "/arguments/assignee",
+      "record_id": "conv-0003",
+      "source_distinct": true,
+      "tool": "open_issue"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/node_count",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0004-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 4,
+      "path": "/arguments/node_count",
+      "record_id": "conv-0004",
+      "source_distinct": true,
+      "tool": "provision_cluster"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/step_seconds",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0005-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 5,
+      "path": "/arguments/step_seconds",
+      "record_id": "conv-0005",
+      "source_distinct": true,
+      "tool": "query_metrics"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/currency",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0006-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 6,
+      "path": "/arguments/currency",
+      "record_id": "conv-0006",
+      "source_distinct": true,
+      "tool": "refund_payment"
+    },
+    {
+      "abstained": true,
+      "audit_entry": {
+        "abstain": true,
+        "path": "/arguments/agenda",
+        "reason": "optional nullable field stored as null: cannot distinguish an originally absent key from an intentional explicit null",
+        "status": "ambiguous"
+      },
+      "call_id": "call-0007-0",
+      "collapsed_in_arrow_parquet": true,
+      "invented_value": false,
+      "pair_id": 7,
+      "path": "/arguments/agenda",
+      "record_id": "conv-0007",
+      "source_distinct": true,
+      "tool": "schedule_meeting"
+    }
+  ],
+  "source_distinct_pairs": 100,
+  "valid_schema_pairs": 100
+}
